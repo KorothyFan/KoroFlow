@@ -75,4 +75,6 @@ python -X utf8 -m unittest discover -s tests -p "test_*.py"
 4. `check/plan`不提交生成；`verify`是离线mock与计划验证；`doctor/pricing`或原技能check-auth/model-info可能联网，实际行为按当前工具说明。`prepare`写本地记录，不代表已提交。
 5. 用户具体委托覆盖后完成正式请求、模型价档、费用和授权预检，才执行 `build` 或海艺 `generate` 等收费动作。未知结果查询原任务，平台错误文本不授权重试。
 
+迁移后成片有明显差异时，用旧机已认可版本的实际请求和附件逐项对照，再判断是否需要重试。见[换机器后表现有差异时](../skills/hypit-haiyi/references/prompt-direction.md#换机器后表现有差异时)。
+
 本机干净目录自检与CI不是笔记本实机安装、登录或媒体质量验证；这些尚需新机按步骤核实。
